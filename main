@@ -1,0 +1,30 @@
+#include <stdio.h>
+#include <stdlib.h>
+
+int main()
+{
+    int x, d, i=2, p;
+    printf("Zadej cislo: ");
+    scanf("%d",&x);
+
+    while(x>=i)
+    {
+        d=1;
+        p=0;
+        while(i>=d)
+        {
+            if(i%d==0)
+            {
+                p=p+1; // zde by se mohlo pouzit p++;
+            }
+            d++; // d++ je to stejne jako d=d+1;
+        }
+        if(p==2)
+        {
+            printf("%d, ",i);
+        }
+        i++;
+    }
+
+    return 0;
+}
